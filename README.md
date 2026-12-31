@@ -1,8 +1,8 @@
-# Hi, I'm Ryohei Sasaki
+# Hi, I'm rsasaki0109
 
-Robotics software engineer at MAP IV (TIER IV group), based in Japan.
+Robotics software engineer based in Japan.
 
-I build open-source tools for SLAM, localization, and sensor fusion across GNSS, LiDAR, Visual, and IMU, plus performance-oriented robotics systems in C++ and ROS 2.
+I build open-source tools for SLAM, localization, and sensor fusion across GNSS, LiDAR, Visual, and IMU, plus robot simulation, GPU computing, and robot learning tools. Mostly in C++, Rust, and Python, running on ROS 2, on CUDA, or right in the browser with WebAssembly.
 
 <p>
   <a href="https://rsasaki0109.github.io/">
