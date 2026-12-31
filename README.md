@@ -24,44 +24,44 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
 
 ### Top Starred
 
-- **[lidar_slam_ros2](https://github.com/rsasaki0109/lidar_slam_ros2)** · **865 stars** · ROS 2 LiDAR SLAM for pointcloud-map authoring, benchmarking, and Autoware-compatible map workflows.
-- **[lidar_localization_ros2](https://github.com/rsasaki0109/lidar_localization_ros2)** · **589 stars** · 3D LiDAR localization with NDT/GICP and pointcloud maps in ROS 2.
-- **[li_slam_ros2](https://github.com/rsasaki0109/li_slam_ros2)** · **436 stars** · Tightly-coupled LiDAR inertial SLAM for ROS 2.
-- **[kalman_filter_localization_ros2](https://github.com/rsasaki0109/kalman_filter_localization_ros2)** · **370 stars** · GNSS / IMU localization using Kalman filtering.
-- **[rust_robotics](https://github.com/rsasaki0109/rust_robotics)** · **266 stars** · Robotics algorithms and reference implementations in Rust.
-- **[gnssplusplus-library](https://github.com/rsasaki0109/gnssplusplus-library)** · **233 stars** · Modern C++ GNSS / RTK / PPP / CLAS toolkit.
+- **[lidar_slam](https://github.com/rsasaki0109/lidar_slam)** · **1,096 stars** · LiDAR SLAM that turns rosbags into Autoware-compatible maps, with ROS 2, without it, or in your browser.
+- **[lidar_localization_ros2](https://github.com/rsasaki0109/lidar_localization_ros2)** · **731 stars** · 3D LiDAR localization with NDT/GICP and pointcloud maps in ROS 2.
+- **[visloc-rs](https://github.com/rsasaki0109/visloc-rs)** · **522 stars** · SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting, and map-based localization in Rust.
+- **[li_slam_ros2](https://github.com/rsasaki0109/li_slam_ros2)** · **440 stars** · Tightly-coupled LiDAR inertial SLAM for ROS 2.
+- **[kalman_filter_localization_ros2](https://github.com/rsasaki0109/kalman_filter_localization_ros2)** · **378 stars** · GNSS / IMU localization using Kalman filtering.
+- **[rust_robotics](https://github.com/rsasaki0109/rust_robotics)** · **281 stars** · 100+ robotics algorithms in Rust: planning, localization, SLAM, control, and benchmarks.
+- **[gnssplusplus-library](https://github.com/rsasaki0109/gnssplusplus-library)** · **278 stars** · Modern C++20 GNSS toolkit with RTK, PPP, CLAS, and IMU fusion.
 - **[lidar_localizer](https://github.com/rsasaki0109/lidar_localizer)** · **186 stars** · LiDAR localizer for Autoware AI.
 
 ### Recent Active
 
-- **[visloc-rs](https://github.com/rsasaki0109/visloc-rs)** · **142 stars** · SfM, visual-inertial SLAM, 3D Gaussian Splatting, and localization in pure Rust.
-- **[CudaRobotics](https://github.com/rsasaki0109/CudaRobotics)** · **137 stars** · CUDA-accelerated robotics algorithms in C++ with 20+ SLAM, planning, and localization demos.
-- **[gnss_gpu](https://github.com/rsasaki0109/gnss_gpu)** · **90 stars** · GPU particle-filter GNSS positioning for the urban canyon with ray-traced NLOS rejection and factor-graph optimization.
-- **[localization_zoo](https://github.com/rsasaki0109/localization_zoo)** · **60 stars** · C++ from-paper reimplementations of LiDAR localization and odometry papers, with benchmarks and tests.
-- **[Calibrex](https://github.com/rsasaki0109/Calibrex)** · **31 stars** · Check whether your robot's sensor calibration is still right: one command, per-axis verdicts for LiDAR, IMU, camera, GNSS, and vehicle.
-- **[RobotNativeEngine](https://github.com/rsasaki0109/RobotNativeEngine)** · **29 stars** · Robot-native Rust simulation core with physics, sensors, Python bindings, and optional ROS 2 adapters.
-- **[aqua_localization](https://github.com/rsasaki0109/aqua_localization)** · **22 stars** · ROS 2 underwater localization for real AUV/ROV data, validated on public ocean datasets.
-- **[SpatialRust](https://github.com/rsasaki0109/SpatialRust)** · **22 stars** · Rust-native spatial computing for point clouds, computer vision, and GPU compute without a C++/FFI layer.
-- **[CloudAnalyzer](https://github.com/rsasaki0109/CloudAnalyzer)** · **22 stars** · CLI-first QA toolkit for point clouds, trajectories, and 3D perception outputs.
-- **[worldmodels_ros2](https://github.com/rsasaki0109/worldmodels_ros2)** · **11 stars** · Run existing world models from ROS 2 with runtimes, adapters, benchmarks, and visualization.
-- **[vla_ros2](https://github.com/rsasaki0109/vla_ros2)** · **11 stars** · ROS 2 runtime, benchmark, and adapter hub for Vision-Language-Action models.
+- **[CudaRobotics](https://github.com/rsasaki0109/CudaRobotics)** · **140 stars** · CUDA-accelerated robotics algorithms in C++ with 20+ SLAM, planning, and localization demos.
+- **[gnss_gpu](https://github.com/rsasaki0109/gnss_gpu)** · **98 stars** · GNSS simulation and localization for forests and cities: 3D signal propagation, GPU positioning algorithms, and interactive visualization.
+- **[Calibrex](https://github.com/rsasaki0109/Calibrex)** · **74 stars** · Check whether your robot's sensor calibration is still right: one command, per-axis verdicts for LiDAR, IMU, camera, GNSS, and vehicle.
+- **[localization_zoo](https://github.com/rsasaki0109/localization_zoo)** · **68 stars** · C++ from-paper reimplementations of LiDAR localization and odometry papers, with benchmarks and tests.
+- **[RobotNativeEngine](https://github.com/rsasaki0109/RobotNativeEngine)** · **64 stars** · Robot-native Rust simulation core with physics, sensors, Python bindings, and optional ROS 2 adapters.
+- **[aqua_localization](https://github.com/rsasaki0109/aqua_localization)** · **28 stars** · ROS 2 underwater localization for real AUV/ROV data, validated on public ocean datasets.
+- **[CloudAnalyzer](https://github.com/rsasaki0109/CloudAnalyzer)** · **27 stars** · Browser-based LiDAR tools for SLAM map correction, point-cloud analysis, and Lanelet2 vector-map drafting, in Rust + WebAssembly.
+- **[SpatialRust](https://github.com/rsasaki0109/SpatialRust)** · **24 stars** · Rust-native spatial computing for point clouds, computer vision, and GPU compute without a C++/FFI layer.
+- **[worldmodels_ros2](https://github.com/rsasaki0109/worldmodels_ros2)** · **14 stars** · Run world models on ROS 2 and Nav2: future occupancy, imagination, anomaly monitoring, and rosbag training.
+- **[vla_ros2](https://github.com/rsasaki0109/vla_ros2)** · **14 stars** · ROS 2 runtime, benchmark, and adapter hub for Vision-Language-Action models.
 
 ## Featured Repositories
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <strong><a href="https://github.com/rsasaki0109/lidar_slam_ros2">lidar_slam_ros2</a></strong><br>
-      <strong>865 stars</strong><br>
-      ROS 2 LiDAR SLAM for pointcloud-map authoring, benchmarking, and Autoware-compatible map workflows.
+      <strong><a href="https://github.com/rsasaki0109/lidar_slam">lidar_slam</a></strong><br>
+      <strong>1,096 stars</strong><br>
+      LiDAR SLAM that turns rosbags into Autoware-compatible maps, with ROS 2, without it, or in your browser.
       <br><br>
-      <a href="https://github.com/rsasaki0109/lidar_slam_ros2">
-        <img alt="lidar_slam_ros2 preview" src="https://raw.githubusercontent.com/rsasaki0109/lidar_slam_ros2/develop/lidarslam/images/slam_koide_outdoor_hard_02a.gif" width="100%">
+      <a href="https://github.com/rsasaki0109/lidar_slam">
+        <img alt="lidar_slam preview" src="https://raw.githubusercontent.com/rsasaki0109/lidar_slam/develop/ros/lidarslam/images/slam_koide_outdoor_hard_02a.gif" width="100%">
       </a>
     </td>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/li_slam_ros2">li_slam_ros2</a></strong><br>
-      <strong>436 stars</strong><br>
+      <strong>440 stars</strong><br>
       Tightly-coupled LiDAR inertial SLAM for ROS 2.
       <br><br>
       <a href="https://github.com/rsasaki0109/li_slam_ros2">
@@ -72,7 +72,7 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
   <tr>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/kalman_filter_localization_ros2">kalman_filter_localization_ros2</a></strong><br>
-      <strong>370 stars</strong><br>
+      <strong>378 stars</strong><br>
       GNSS / IMU localization using Kalman filtering.
       <br><br>
       <a href="https://github.com/rsasaki0109/kalman_filter_localization_ros2">
@@ -81,7 +81,7 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
     </td>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/lidar_localization_ros2">lidar_localization_ros2</a></strong><br>
-      <strong>589 stars</strong><br>
+      <strong>731 stars</strong><br>
       3D LiDAR localization with NDT/GICP and pointcloud maps in ROS 2.
       <br><br>
       <a href="https://github.com/rsasaki0109/lidar_localization_ros2">
@@ -92,8 +92,8 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
   <tr>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/rust_robotics">rust_robotics</a></strong><br>
-      <strong>266 stars</strong><br>
-      Robotics algorithms and reference implementations in Rust.
+      <strong>281 stars</strong><br>
+      100+ robotics algorithms in Rust: planning, localization, SLAM, control, and benchmarks.
       <br><br>
       <a href="https://github.com/rsasaki0109/rust_robotics">
         <img alt="rust_robotics preview" src="https://raw.githubusercontent.com/rsasaki0109/rust_robotics/main/media/dijkstra-motion-planner.gif" width="100%">
@@ -101,8 +101,8 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
     </td>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/gnssplusplus-library">gnssplusplus-library</a></strong><br>
-      <strong>233 stars</strong><br>
-      Modern C++ GNSS / RTK / PPP / CLAS toolkit.
+      <strong>278 stars</strong><br>
+      Modern C++20 GNSS toolkit with RTK, PPP, CLAS, and IMU fusion.
       <br><br>
       <a href="https://github.com/rsasaki0109/gnssplusplus-library">
         <img alt="gnssplusplus-library preview" src="https://raw.githubusercontent.com/rsasaki0109/gnssplusplus-library/afa214a/docs/odaiba_hero.gif" width="100%">
@@ -112,8 +112,8 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
   <tr>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/gnss_gpu">gnss_gpu</a></strong><br>
-      <strong>90 stars</strong><br>
-      GPU particle-filter GNSS positioning for the urban canyon with ray-traced NLOS rejection and factor-graph optimization.
+      <strong>98 stars</strong><br>
+      GNSS simulation and localization for forests and cities: 3D signal propagation, GPU positioning algorithms, and interactive visualization.
       <br><br>
       <a href="https://github.com/rsasaki0109/gnss_gpu">
         <img alt="gnss_gpu preview" src="https://raw.githubusercontent.com/rsasaki0109/gnss_gpu/main/docs/assets/media/particles/particle_viz_odaiba.gif" width="100%">
@@ -121,7 +121,7 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
     </td>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/localization_zoo">localization_zoo</a></strong><br>
-      <strong>60 stars</strong><br>
+      <strong>68 stars</strong><br>
       C++ from-paper reimplementations of LiDAR localization and odometry papers, with benchmarks and tests.
       <br><br>
       <a href="https://github.com/rsasaki0109/localization_zoo">
@@ -132,8 +132,8 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
   <tr>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/visloc-rs">visloc-rs</a></strong><br>
-      <strong>142 stars</strong><br>
-      SfM, visual-inertial SLAM, 3D Gaussian Splatting, and localization in pure Rust.
+      <strong>522 stars</strong><br>
+      SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting, and map-based localization in Rust.
       <br><br>
       <a href="https://github.com/rsasaki0109/visloc-rs">
         <img alt="visloc-rs preview" src="https://raw.githubusercontent.com/rsasaki0109/visloc-rs/main/docs/assets/hero_vislam_lamaria.gif" width="100%">
@@ -141,7 +141,7 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
     </td>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/dynamic-3d-object-removal">dynamic-3d-object-removal</a></strong><br>
-      <strong>97 stars</strong><br>
+      <strong>114 stars</strong><br>
       LiDAR dynamic object removal with public demos and a ROS 2 realtime node.
       <br><br>
       <a href="https://github.com/rsasaki0109/dynamic-3d-object-removal">
@@ -152,7 +152,7 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
   <tr>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/CudaRobotics">CudaRobotics</a></strong><br>
-      <strong>137 stars</strong><br>
+      <strong>140 stars</strong><br>
       CUDA-accelerated robotics algorithms in C++ with 20+ SLAM, planning, and localization demos.
       <br><br>
       <a href="https://github.com/rsasaki0109/CudaRobotics">
@@ -161,7 +161,7 @@ I build open-source tools for SLAM, localization, and sensor fusion across GNSS,
     </td>
     <td valign="top" width="50%">
       <strong><a href="https://github.com/rsasaki0109/RobotNativeEngine">RobotNativeEngine</a></strong><br>
-      <strong>29 stars</strong><br>
+      <strong>64 stars</strong><br>
       Robot-native Rust simulation core with physics, sensors, Python bindings, and optional ROS 2 adapters.
       <br><br>
       <a href="https://github.com/rsasaki0109/RobotNativeEngine">
